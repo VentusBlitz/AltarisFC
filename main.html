@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#100812">
   <title>Altaris FC</title>
+  <script>
+    // Login guard: send anyone who hasn't logged in back to index.html
+    (function () {
+      function authed() { try { return sessionStorage.getItem('altarisAuth') === '1'; } catch (e) { return false; } }
+      if (!authed()) { document.documentElement.style.display = 'none'; window.location.replace('index.html'); }
+      window.addEventListener('pageshow', function () { if (!authed()) window.location.replace('index.html'); });
+    })();
+  </script>
   <link rel="stylesheet" href="style_main.css">
 </head>
 <body>

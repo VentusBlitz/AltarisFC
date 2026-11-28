@@ -5,6 +5,7 @@ function validate(event)
     var pass = document.getElementById("password").value;
     if(usr=="ventus" && pass=="vblitz")
     {
+        try { sessionStorage.setItem("altarisAuth", "1"); } catch (e) {}
         window.location.href = "main.html";
     }
     else{
