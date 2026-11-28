@@ -39,105 +39,7 @@
 
       <div id="noResults" class="no-results" hidden>No players match your search.</div>
 
-      <section id="goalkeepers">
-        <h2><span class="section-index">01</span> Goalkeepers <span class="section-line"></span></h2>
-        <div class="card-container">
-          <div class="card">
-            <img src="assets/images/pidofilio.jpg" alt="Cesar Pidofíilio">
-            <h3>Cesar Pidofíilio</h3>
-            <p class="country"><img class="flag" src="assets/flags/es.svg" alt="" width="20" height="14"> Spain</p>
-          </div>
-          <div class="card">
-            <img src="https://via.placeholder.com/100" alt="Ionuț Panu">
-            <h3>Ionuț Panu</h3>
-            <p class="country"><img class="flag" src="assets/flags/ro.svg" alt="" width="20" height="14"> Romania</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="defenders">
-        <h2><span class="section-index">02</span> Defenders <span class="section-line"></span></h2>
-        <div class="card-container">
-          <div class="card">
-            <img src="https://via.placeholder.com/100" alt="Juan Maresca">
-            <h3>Juan Maresca</h3>
-            <p class="country"><img class="flag" src="assets/flags/ar.svg" alt="" width="20" height="14"> Argentina</p>
-            <p class="position">Centre-Back</p>
-          </div>
-          <div class="card">
-            <img src="https://via.placeholder.com/100" alt="Dirk van de Berg">
-            <h3>Dirk van de Berg</h3>
-            <p class="country"><img class="flag" src="assets/flags/nl.svg" alt="" width="20" height="14"> Netherlands</p>
-            <p class="position">Centre-Back</p>
-          </div>
-          <div class="card">
-            <img src="https://via.placeholder.com/100" alt="Jose Gomes">
-            <h3>Jose Gomes</h3>
-            <p class="country"><img class="flag" src="assets/flags/pt.svg" alt="" width="20" height="14"> Portugal</p>
-            <p class="position">Centre-Back</p>
-          </div>
-          <div class="card">
-            <img src="https://via.placeholder.com/100" alt="Zsolt Biri">
-            <h3>Zsolt Biri</h3>
-            <p class="country"><img class="flag" src="assets/flags/hu.svg" alt="" width="20" height="14"> Hungary</p>
-            <p class="position">Centre-Back</p>
-          </div>
-          <div class="card">
-            <img src="assets/images/handel.jpg" alt="Markus Händel">
-            <h3>Markus Händel</h3>
-            <p class="country"><img class="flag" src="assets/flags/at.svg" alt="" width="20" height="14"> Austria</p>
-            <p class="position">Right-Back</p>
-          </div>
-          <div class="card">
-            <img src="https://via.placeholder.com/100" alt="Clemence Balogun">
-            <h3>Clemence Balogun</h3>
-            <p class="country"><img class="flag" src="assets/flags/gb-eng.svg" alt="" width="20" height="14"> England</p>
-            <p class="position">Right-Back</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="midfielders">
-        <h2><span class="section-index">03</span> Midfielders <span class="section-line"></span></h2>
-        <div class="card-container">
-          <div class="card">
-            <img src="https://via.placeholder.com/100" alt="Luka Modrić">
-            <h3>Luka Modrić</h3>
-            <p class="position">Midfielder - Real Madrid</p>
-          </div>
-          <div class="card">
-            <img src="https://via.placeholder.com/100" alt="Kevin De Bruyne">
-            <h3>Kevin De Bruyne</h3>
-            <p class="position">Midfielder - Manchester City</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="forwards">
-        <h2><span class="section-index">04</span> Forwards <span class="section-line"></span></h2>
-        <div class="card-container">
-          <div class="card">
-            <img src="https://via.placeholder.com/100" alt="Lionel Messi">
-            <h3>Lionel Messi</h3>
-            <p class="position">Forward - Inter Miami</p>
-          </div>
-          <div class="card">
-            <img src="https://via.placeholder.com/100" alt="Cristiano Ronaldo">
-            <h3>Cristiano Ronaldo</h3>
-            <p class="position">Forward - Al Nassr</p>
-          </div>
-          <div class="card">
-            <img src="https://via.placeholder.com/100" alt="Kylian Mbappé">
-            <h3>Kylian Mbappé</h3>
-            <p class="position">Forward - PSG</p>
-          </div>
-          <div class="card">
-            <img src="https://via.placeholder.com/100" alt="Erling Haaland">
-            <h3>Erling Haaland</h3>
-            <p class="position">Forward - Manchester City</p>
-          </div>
-        </div>
-      </section>
+      <div id="squadList"></div>
     </div>
 
     <div id="statsPage" class="page" role="tabpanel" aria-labelledby="statsTab" hidden>
@@ -214,24 +116,90 @@
     squadTab.addEventListener('click', () => showPage('squad'));
     statsTab.addEventListener('click', () => showPage('stats'));
 
-    const searchInput = document.getElementById('searchInput');
-    const cards = [...document.querySelectorAll('.card')];
-    const sections = [...document.querySelectorAll('#squadPage section')];
-    const noResults = document.getElementById('noResults');
+    // ============================================================
+    //  SQUAD DATA  -  add / remove / edit players here
+    //  position : "Goalkeepers" | "Defenders" | "Midfielders" | "Forwards"
+    //  country  : a key from the COUNTRIES list below (optional)
+    //  role     : text shown under the name (optional), e.g. "Centre-Back"
+    //  image    : path to photo; leave out to use the default placeholder
+    // ============================================================
+    const COUNTRIES = {
+      es: { name: 'Spain',       flag: 'assets/flags/es.svg' },
+      ro: { name: 'Romania',     flag: 'assets/flags/ro.svg' },
+      ar: { name: 'Argentina',   flag: 'assets/flags/ar.svg' },
+      nl: { name: 'Netherlands', flag: 'assets/flags/nl.svg' },
+      pt: { name: 'Portugal',    flag: 'assets/flags/pt.svg' },
+      hu: { name: 'Hungary',     flag: 'assets/flags/hu.svg' },
+      at: { name: 'Austria',     flag: 'assets/flags/at.svg' },
+      en: { name: 'England',     flag: 'assets/flags/gb-eng.svg' }
+    };
 
-    searchInput.addEventListener('input', function () {
-      const query = this.value.trim().toLowerCase();
-      let visibleCount = 0;
-      cards.forEach(card => {
-        const matches = card.textContent.toLowerCase().includes(query);
-        card.hidden = !matches;
-        if (matches) visibleCount++;
-      });
-      sections.forEach(section => {
-        section.hidden = ![...section.querySelectorAll('.card')].some(card => !card.hidden);
-      });
-      noResults.hidden = visibleCount !== 0;
-    });
+    const POSITIONS = ['Goalkeepers', 'Defenders', 'Midfielders', 'Forwards'];
+    const DEFAULT_IMAGE = 'https://via.placeholder.com/100';
+
+    const players = [
+      // Goalkeepers
+      { name: 'Cesar Pidofíilio',  position: 'Goalkeepers', country: 'es', image: 'assets/images/pidofilio.jpg' },
+      { name: 'Ionuț Panu',        position: 'Goalkeepers', country: 'ro' },
+      // Defenders
+      { name: 'Juan Maresca',      position: 'Defenders', country: 'ar', role: 'Centre-Back' },
+      { name: 'Dirk van de Berg',  position: 'Defenders', country: 'nl', role: 'Centre-Back' },
+      { name: 'Jose Gomes',        position: 'Defenders', country: 'pt', role: 'Centre-Back' },
+      { name: 'Zsolt Biri',        position: 'Defenders', country: 'hu', role: 'Centre-Back' },
+      { name: 'Markus Händel',     position: 'Defenders', country: 'at', role: 'Right-Back', image: 'assets/images/handel.jpg' },
+      { name: 'Clemence Balogun',  position: 'Defenders', country: 'en', role: 'Right-Back' },
+      // Midfielders
+      { name: 'Luka Modrić',       position: 'Midfielders', role: 'Midfielder - Real Madrid' },
+      { name: 'Kevin De Bruyne',   position: 'Midfielders', role: 'Midfielder - Manchester City' },
+      // Forwards
+      { name: 'Lionel Messi',      position: 'Forwards', role: 'Forward - Inter Miami' },
+      { name: 'Cristiano Ronaldo', position: 'Forwards', role: 'Forward - Al Nassr' },
+      { name: 'Kylian Mbappé',     position: 'Forwards', role: 'Forward - PSG' },
+      { name: 'Erling Haaland',    position: 'Forwards', role: 'Forward - Manchester City' }
+    ];
+
+    const squadList = document.getElementById('squadList');
+    const noResults = document.getElementById('noResults');
+    const searchInput = document.getElementById('searchInput');
+
+    function escapeHTML(s) {
+      return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    function playerCard(p) {
+      const c = COUNTRIES[p.country];
+      return `
+          <div class="card">
+            <img src="${escapeHTML(p.image || DEFAULT_IMAGE)}" alt="${escapeHTML(p.name)}">
+            <h3>${escapeHTML(p.name)}</h3>
+            ${c ? `<p class="country"><img class="flag" src="${c.flag}" alt="" width="20" height="14"> ${c.name}</p>` : ''}
+            ${p.role ? `<p class="position">${escapeHTML(p.role)}</p>` : ''}
+          </div>`;
+    }
+
+    function renderSquad(query = '') {
+      const q = query.trim().toLowerCase();
+      const matches = p => !q || [p.name, p.role, p.position, (COUNTRIES[p.country] || {}).name]
+        .filter(Boolean).join(' ').toLowerCase().includes(q);
+
+      let shown = 0, index = 0;
+      squadList.innerHTML = POSITIONS.map(pos => {
+        index++;
+        const list = players.filter(p => p.position === pos && matches(p));
+        shown += list.length;
+        if (!list.length) return '';
+        return `
+      <section id="${pos.toLowerCase()}">
+        <h2><span class="section-index">${String(index).padStart(2, '0')}</span> ${pos} <span class="section-line"></span></h2>
+        <div class="card-container">${list.map(playerCard).join('')}
+        </div>
+      </section>`;
+      }).join('');
+      noResults.hidden = shown !== 0;
+    }
+
+    searchInput.addEventListener('input', function () { renderSquad(this.value); });
+    renderSquad();
 
     const gameSelect = document.getElementById('gameSelect');
     const selectedGameTitle = document.getElementById('selectedGameTitle');
