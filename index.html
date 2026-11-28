@@ -13,10 +13,10 @@
 <body>
     <div class="login-container">
         <h2>User Portal</h2>
-        <form method="POST">
+        <form onsubmit="return validate(event)">
         <input type="text" name="username" placeholder="Username" id="username" required />
         <input type="password" name="password" placeholder="Password" id="password" required />
-        <button type="submit" onclick="validate()">Log In</button>
+        <button type="submit">Log In</button>
         </form>
     </div>
 </body>
