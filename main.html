@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100812">
+  <title>Altaris FC</title>
+  <link rel="stylesheet" href="style_main.css">
+</head>
+<body>
+  <nav class="topbar">
+    <a class="logo" href="main.html" aria-label="Altaris FC home">
+      <span class="logo-mark">A</span>
+      <span>ALTARIS <b>FC</b></span>
+    </a>
+    <div class="nav-tabs" role="tablist" aria-label="Main navigation">
+      <button class="nav-tab active" id="squadTab" role="tab" aria-selected="true" aria-controls="squadPage">Squad</button>
+      <button class="nav-tab" id="statsTab" role="tab" aria-selected="false" aria-controls="statsPage">Stats</button>
+    </div>
+    <div class="topbar-accent">CLUB DATABASE <span>///</span></div>
+  </nav>
+
+  <main>
+    <div id="squadPage" class="page active" role="tabpanel" aria-labelledby="squadTab">
+      <div class="page-heading">
+        <div>
+          <p class="eyebrow">FIRST TEAM // PLAYER DIRECTORY</p>
+          <h1>THE <span>SQUAD</span></h1>
+          <p class="subtitle">The players representing Altaris FC.</p>
+        </div>
+        <div class="heading-chip"><span class="status-dot"></span> SQUAD OVERVIEW</div>
+      </div>
+
+      <div class="search-container">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input type="text" id="searchInput" placeholder="Search players..." aria-label="Search players">
+        <span class="search-hint">PLAYER SEARCH</span>
+      </div>
+
+      <div id="noResults" class="no-results" hidden>No players match your search.</div>
+
+      <section id="goalkeepers">
+        <h2><span class="section-index">01</span> Goalkeepers <span class="section-line"></span></h2>
+        <div class="card-container">
+          <div class="card">
+            <img src="assets/images/pidofilio.jpg" alt="Cesar Pidofíilio">
+            <h3>Cesar Pidofíilio</h3>
+            <p class="country"><img class="flag" src="assets/flags/es.svg" alt="" width="20" height="14"> Spain</p>
+          </div>
+          <div class="card">
+            <img src="https://via.placeholder.com/100" alt="Ionuț Panu">
+            <h3>Ionuț Panu</h3>
+            <p class="country"><img class="flag" src="assets/flags/ro.svg" alt="" width="20" height="14"> Romania</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="defenders">
+        <h2><span class="section-index">02</span> Defenders <span class="section-line"></span></h2>
+        <div class="card-container">
+          <div class="card">
+            <img src="https://via.placeholder.com/100" alt="Juan Maresca">
+            <h3>Juan Maresca</h3>
+            <p class="country"><img class="flag" src="assets/flags/ar.svg" alt="" width="20" height="14"> Argentina</p>
+            <p class="position">Centre-Back</p>
+          </div>
+          <div class="card">
+            <img src="https://via.placeholder.com/100" alt="Dirk van de Berg">
+            <h3>Dirk van de Berg</h3>
+            <p class="country"><img class="flag" src="assets/flags/nl.svg" alt="" width="20" height="14"> Netherlands</p>
+            <p class="position">Centre-Back</p>
+          </div>
+          <div class="card">
+            <img src="https://via.placeholder.com/100" alt="Jose Gomes">
+            <h3>Jose Gomes</h3>
+            <p class="country"><img class="flag" src="assets/flags/pt.svg" alt="" width="20" height="14"> Portugal</p>
+            <p class="position">Centre-Back</p>
+          </div>
+          <div class="card">
+            <img src="https://via.placeholder.com/100" alt="Zsolt Biri">
+            <h3>Zsolt Biri</h3>
+            <p class="country"><img class="flag" src="assets/flags/hu.svg" alt="" width="20" height="14"> Hungary</p>
+            <p class="position">Centre-Back</p>
+          </div>
+          <div class="card">
+            <img src="assets/images/handel.jpg" alt="Markus Händel">
+            <h3>Markus Händel</h3>
+            <p class="country"><img class="flag" src="assets/flags/at.svg" alt="" width="20" height="14"> Austria</p>
+            <p class="position">Right-Back</p>
+          </div>
+          <div class="card">
+            <img src="https://via.placeholder.com/100" alt="Clemence Balogun">
+            <h3>Clemence Balogun</h3>
+            <p class="country"><img class="flag" src="assets/flags/gb-eng.svg" alt="" width="20" height="14"> England</p>
+            <p class="position">Right-Back</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="midfielders">
+        <h2><span class="section-index">03</span> Midfielders <span class="section-line"></span></h2>
+        <div class="card-container">
+          <div class="card">
+            <img src="https://via.placeholder.com/100" alt="Luka Modrić">
+            <h3>Luka Modrić</h3>
+            <p class="position">Midfielder - Real Madrid</p>
+          </div>
+          <div class="card">
+            <img src="https://via.placeholder.com/100" alt="Kevin De Bruyne">
+            <h3>Kevin De Bruyne</h3>
+            <p class="position">Midfielder - Manchester City</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="forwards">
+        <h2><span class="section-index">04</span> Forwards <span class="section-line"></span></h2>
+        <div class="card-container">
+          <div class="card">
+            <img src="https://via.placeholder.com/100" alt="Lionel Messi">
+            <h3>Lionel Messi</h3>
+            <p class="position">Forward - Inter Miami</p>
+          </div>
+          <div class="card">
+            <img src="https://via.placeholder.com/100" alt="Cristiano Ronaldo">
+            <h3>Cristiano Ronaldo</h3>
+            <p class="position">Forward - Al Nassr</p>
+          </div>
+          <div class="card">
+            <img src="https://via.placeholder.com/100" alt="Kylian Mbappé">
+            <h3>Kylian Mbappé</h3>
+            <p class="position">Forward - PSG</p>
+          </div>
+          <div class="card">
+            <img src="https://via.placeholder.com/100" alt="Erling Haaland">
+            <h3>Erling Haaland</h3>
+            <p class="position">Forward - Manchester City</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="statsPage" class="page" role="tabpanel" aria-labelledby="statsTab" hidden>
+      <div class="page-heading">
+        <div>
+          <p class="eyebrow">PERFORMANCE CENTRE // DATA HUB</p>
+          <h1>CLUB <span>STATS</span></h1>
+          <p class="subtitle">Track the numbers across each edition.</p>
+        </div>
+        <div class="heading-chip"><span class="status-dot"></span> ANALYTICS</div>
+      </div>
+
+      <section class="stats-panel">
+        <div class="stats-panel-head">
+          <div>
+            <p class="eyebrow">SELECT DATABASE</p>
+            <h2>Game edition</h2>
+          </div>
+          <span class="panel-code">DATASET_01</span>
+        </div>
+        <label for="gameSelect">Choose a game</label>
+        <div class="select-wrap">
+          <select id="gameSelect">
+            <option value="FC26">EA SPORTS FC 26</option>
+            <option value="FC27">EA SPORTS FC 27</option>
+          </select>
+          <span aria-hidden="true">⌄</span>
+        </div>
+        <div class="selected-game" aria-live="polite">
+          <div class="game-emblem">FC</div>
+          <div>
+            <p class="eyebrow">CURRENTLY VIEWING</p>
+            <h3 id="selectedGameTitle">EA SPORTS FC 26</h3>
+          </div>
+          <span class="edition-tag" id="selectedEdition">FC26</span>
+        </div>
+        <div class="stats-table-wrap" id="statsTableWrap">
+          <table class="stats-table" id="statsTable">
+            <thead><tr>
+              <th data-key="name">Player</th><th data-key="goals">Goals</th><th data-key="assists">Assists</th><th data-key="contrib">Goal Contributions</th>
+            </tr></thead>
+            <tbody id="statsBody"></tbody>
+          </table>
+        </div>
+        <div class="stats-empty" id="statsEmpty" hidden>
+          <span class="empty-icon">▦</span>
+          <h3>No stats yet</h3>
+          <p>No statistics have been added for <strong id="emptyGameName">FC 26</strong> yet.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer><span>ALTARIS FC</span> <i>///</i> CLUB DATABASE</footer>
+
+  <script>
+    const squadTab = document.getElementById('squadTab');
+    const statsTab = document.getElementById('statsTab');
+    const squadPage = document.getElementById('squadPage');
+    const statsPage = document.getElementById('statsPage');
+
+    function showPage(page) {
+      const isSquad = page === 'squad';
+      squadPage.hidden = !isSquad;
+      statsPage.hidden = isSquad;
+      squadPage.classList.toggle('active', isSquad);
+      statsPage.classList.toggle('active', !isSquad);
+      squadTab.classList.toggle('active', isSquad);
+      statsTab.classList.toggle('active', !isSquad);
+      squadTab.setAttribute('aria-selected', String(isSquad));
+      statsTab.setAttribute('aria-selected', String(!isSquad));
+    }
+
+    squadTab.addEventListener('click', () => showPage('squad'));
+    statsTab.addEventListener('click', () => showPage('stats'));
+
+    const searchInput = document.getElementById('searchInput');
+    const cards = [...document.querySelectorAll('.card')];
+    const sections = [...document.querySelectorAll('#squadPage section')];
+    const noResults = document.getElementById('noResults');
+
+    searchInput.addEventListener('input', function () {
+      const query = this.value.trim().toLowerCase();
+      let visibleCount = 0;
+      cards.forEach(card => {
+        const matches = card.textContent.toLowerCase().includes(query);
+        card.hidden = !matches;
+        if (matches) visibleCount++;
+      });
+      sections.forEach(section => {
+        section.hidden = ![...section.querySelectorAll('.card')].some(card => !card.hidden);
+      });
+      noResults.hidden = visibleCount !== 0;
+    });
+
+    const gameSelect = document.getElementById('gameSelect');
+    const selectedGameTitle = document.getElementById('selectedGameTitle');
+    const selectedEdition = document.getElementById('selectedEdition');
+    const emptyGameName = document.getElementById('emptyGameName');
+
+    const statsData = {
+      FC26: [
+        { name: "Markus Handel", goals: 2, assists: 1 },
+        { name: "Magnus Windenhelm", goals: 0, assists: 1 },
+        { name: "Adolph Heielreich", goals: 5, assists: 3 },
+        { name: "Assane Lourin", goals: 0, assists: 1 },
+        { name: "Clement Ponga", goals: 1, assists: 11 },
+        { name: "Rodrigo Barricado", goals: 5, assists: 5 },
+        { name: "Wassim Ben Chudir", goals: 7, assists: 6 },
+        { name: "Paecanha", goals: 1, assists: 6 },
+        { name: "Igor Nunquachev", goals: 4, assists: 4 },
+        { name: "Emenike Kalu", goals: 2, assists: 7 },
+        { name: "Zende Afrifa", goals: 3, assists: 0 },
+        { name: "Petr Panudek", goals: 1, assists: 14 },
+        { name: "Erik Ten Hag", goals: 0, assists: 2 },
+        { name: "Theodore Pantkohler", goals: 1, assists: 0 },
+        { name: "Vladimir Bolod", goals: 5, assists: 15 },
+        { name: "Yoshinari Kanachoda", goals: 55, assists: 37 },
+        { name: "Horninha", goals: 12, assists: 37 },
+        { name: "Dani Abalo", goals: 9, assists: 24 },
+        { name: "Morten Ichgard", goals: 5, assists: 11 },
+        { name: "Nathaniel Nygg", goals: 7, assists: 22 },
+        { name: "Santiago Pachachocha", goals: 0, assists: 1 }
+      ],
+      FC27: []
+    };
+
+    const statsBody = document.getElementById('statsBody');
+    const statsTableWrap = document.getElementById('statsTableWrap');
+    const statsEmpty = document.getElementById('statsEmpty');
+    let sortKey = 'contrib', sortDir = -1, currentGame = 'FC26';
+
+    function renderStats() {
+      const rows = (statsData[currentGame] || []).map(p => ({ ...p, contrib: p.goals + p.assists }));
+      statsTableWrap.hidden = statsEmpty.hidden = false;
+      if (!rows.length) { statsTableWrap.hidden = true; return; }
+      statsEmpty.hidden = true;
+      rows.sort((a, b) => sortKey === 'name'
+        ? sortDir * a.name.localeCompare(b.name)
+        : sortDir * (a[sortKey] - b[sortKey]) || a.name.localeCompare(b.name));
+      statsBody.innerHTML = rows.map(p =>
+        `<tr><td>${p.name}</td><td>${p.goals}</td><td>${p.assists}</td><td class="contrib">${p.contrib}</td></tr>`).join('');
+      document.querySelectorAll('#statsTable th').forEach(th =>
+        th.classList.toggle('sorted', th.dataset.key === sortKey));
+    }
+
+    document.querySelectorAll('#statsTable th').forEach(th => th.addEventListener('click', () => {
+      const k = th.dataset.key;
+      sortDir = sortKey === k ? -sortDir : (k === 'name' ? 1 : -1);
+      sortKey = k;
+      renderStats();
+    }));
+    renderStats();
+
+    gameSelect.addEventListener('change', function () {
+      const game = this.value;
+      selectedGameTitle.textContent = `EA SPORTS ${game.replace('FC', 'FC ')}`;
+      selectedEdition.textContent = game;
+      emptyGameName.textContent = game.replace('FC', 'FC ');
+      currentGame = game;
+      renderStats();
+    });
+  </script>
+</body>
+</html>
