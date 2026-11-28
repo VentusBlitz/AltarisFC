@@ -95,6 +95,7 @@
 
   <footer><span>ALTARIS FC</span> <i>///</i> CLUB DATABASE</footer>
 
+  <script src="countries.js"></script>
   <script>
     const squadTab = document.getElementById('squadTab');
     const statsTab = document.getElementById('statsTab');
@@ -119,20 +120,12 @@
     // ============================================================
     //  SQUAD DATA  -  add / remove / edit players here
     //  position : "Goalkeepers" | "Defenders" | "Midfielders" | "Forwards"
-    //  country  : a key from the COUNTRIES list below (optional)
+    //  country  : a code from countries.js, e.g. 'es', 'gb-eng' (optional)
     //  role     : text shown under the name (optional), e.g. "Centre-Back"
     //  image    : path to photo; leave out to use the default placeholder
     // ============================================================
-    const COUNTRIES = {
-      es: { name: 'Spain',       flag: 'assets/flags/es.svg' },
-      ro: { name: 'Romania',     flag: 'assets/flags/ro.svg' },
-      ar: { name: 'Argentina',   flag: 'assets/flags/ar.svg' },
-      nl: { name: 'Netherlands', flag: 'assets/flags/nl.svg' },
-      pt: { name: 'Portugal',    flag: 'assets/flags/pt.svg' },
-      hu: { name: 'Hungary',     flag: 'assets/flags/hu.svg' },
-      at: { name: 'Austria',     flag: 'assets/flags/at.svg' },
-      en: { name: 'England',     flag: 'assets/flags/gb-eng.svg' }
-    };
+    // COUNTRIES (all countries + flags) comes from countries.js
+    const COUNTRY_BY_CODE = Object.fromEntries(COUNTRIES.map(c => [c.code, c]));
 
     const POSITIONS = ['Goalkeepers', 'Defenders', 'Midfielders', 'Forwards'];
     const DEFAULT_IMAGE = 'https://via.placeholder.com/100';
@@ -147,7 +140,7 @@
       { name: 'Jose Gomes',        position: 'Defenders', country: 'pt', role: 'Centre-Back' },
       { name: 'Zsolt Biri',        position: 'Defenders', country: 'hu', role: 'Centre-Back' },
       { name: 'Markus Händel',     position: 'Defenders', country: 'at', role: 'Right-Back', image: 'assets/images/handel.jpg' },
-      { name: 'Clemence Balogun',  position: 'Defenders', country: 'en', role: 'Right-Back' },
+      { name: 'Clemence Balogun',  position: 'Defenders', country: 'gb-eng', role: 'Right-Back' },
       // Midfielders
       { name: 'Luka Modrić',       position: 'Midfielders', role: 'Midfielder - Real Madrid' },
       { name: 'Kevin De Bruyne',   position: 'Midfielders', role: 'Midfielder - Manchester City' },
@@ -167,7 +160,7 @@
     }
 
     function playerCard(p) {
-      const c = COUNTRIES[p.country];
+      const c = COUNTRY_BY_CODE[p.country];
       return `
           <div class="card">
             <img src="${escapeHTML(p.image || DEFAULT_IMAGE)}" alt="${escapeHTML(p.name)}">
@@ -179,7 +172,7 @@
 
     function renderSquad(query = '') {
       const q = query.trim().toLowerCase();
-      const matches = p => !q || [p.name, p.role, p.position, (COUNTRIES[p.country] || {}).name]
+      const matches = p => !q || [p.name, p.role, p.position, (COUNTRY_BY_CODE[p.country] || {}).name]
         .filter(Boolean).join(' ').toLowerCase().includes(q);
 
       let shown = 0, index = 0;
