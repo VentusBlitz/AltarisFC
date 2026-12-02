@@ -15,10 +15,13 @@ const players = [
       { name: 'Markus Händel',     position: 'Defenders', country: 'at', role: 'Right-Back', image: 'assets/images/handel.jpg' },
       { name: 'Clemence Balogun',  position: 'Defenders', country: 'gb-eng', role: 'Right-Back' },
       // Midfielders 
+      { name: 'Lars Svenøy', position: 'Midfielders', country: 'fi', role: 'Central Midfielder' },
       { name: 'Andrés Parra', position: 'Midfielders', country: 'es', role: 'Central Midfielder' },
       { name: 'Horninha', position: 'Midfielders', country: 'pt', role: 'Central Midfielder', image: 'https://i.pinimg.com/736x/31/3f/dc/313fdca4ec088357966687c7c27c3dcc.jpg' },
+      { name: 'Dani Abalo', position: 'Midfielders', country: 'es', role: 'Central Midfielder' },
       // Forwards
       { name: 'Mario Kutter',      position: 'Forwards', country: 'de', role: 'Striker' },
       { name: 'Laude Cabal', position: 'Forwards', country: 'fr', role: 'Striker' },
-      { name: 'Yoshinari Kanachoda', position: 'Forwards', country: 'jp', role: 'Striker', image: 'https://i.pinimg.com/736x/26/d9/20/26d9209ea867258b01f4390c4fe3da37.jpg' }
+      { name: 'Yoshinari Kanachoda', position: 'Forwards', country: 'jp', role: 'Striker', image: 'https://i.pinimg.com/736x/26/d9/20/26d9209ea867258b01f4390c4fe3da37.jpg' },
+      { name: 'Boubacar Garmaré', position: 'Forwards', country: 'ci', role: 'Striker' }
     ];
