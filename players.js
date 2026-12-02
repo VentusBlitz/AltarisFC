@@ -4,7 +4,7 @@ const players = [
       { name: 'Ionuț Panu',        position: 'Goalkeepers', country: 'ro' },
       { name: 'Theodore Pantköhler',        position: 'Goalkeepers', country: 'de' },
       // Defenders
-      { name: 'Juan Maresca',      position: 'Defenders', country: 'ar', role: 'Centre-Back', image: 'https://cdn.vectorstock.com/i/500p/54/17/faceless-man-placeholder-vector-24005417.jpg' },
+      { name: 'Juan Maresca',      position: 'Defenders', country: 'ar', role: 'Centre-Back' },
       { name: 'Dirk van de Berg',  position: 'Defenders', country: 'nl', role: 'Centre-Back' },
       { name: 'Jose Gomes',        position: 'Defenders', country: 'pt', role: 'Centre-Back' },
       { name: 'Zsolt Biri',        position: 'Defenders', country: 'hu', role: 'Centre-Back' },
