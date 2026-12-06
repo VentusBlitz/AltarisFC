@@ -19,6 +19,10 @@ const players = [
       { name: 'Andrés Parra', position: 'Midfielders', country: 'es', role: 'Central Midfielder' },
       { name: 'Horninha', position: 'Midfielders', country: 'pt', role: 'Central Midfielder', image: 'https://i.pinimg.com/736x/31/3f/dc/313fdca4ec088357966687c7c27c3dcc.jpg' },
       { name: 'Dani Abalo', position: 'Midfielders', country: 'es', role: 'Central Midfielder' },
+      { name: 'Rodrigo Peñiz', position: 'Midfielders', country: 'co', role: 'Central Midfielder' },
+      { name: 'Stanislav Lobodonka', position: 'Midfielders', country: 'sk', role: 'Central Midfielder' },
+      { name: 'Abhishek Laora', position: 'Midfielders', country: 'in', role: 'Central Midfielder' },
+      { name: 'Haruto Yamaguchi', position: 'Midfielders', country: 'jp', role: 'Central Midfielder' },
       // Forwards
       { name: 'Mario Kutter',      position: 'Forwards', country: 'de', role: 'Striker' },
       { name: 'Laude Cabal', position: 'Forwards', country: 'fr', role: 'Striker' },
