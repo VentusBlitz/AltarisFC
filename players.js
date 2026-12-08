@@ -3,7 +3,7 @@ const players = [
       { name: 'Cesar Pidofíilio',  position: 'Goalkeepers', country: 'es', image: 'assets/images/pidofilio.jpg' },
       { name: 'Ionuț Panu',        position: 'Goalkeepers', country: 'ro' },
       { name: 'Theodore Pantköhler',        position: 'Goalkeepers', country: 'de' },
-      { name: 'Christos Balcherakis',        position: 'Goalkeepers', country: 'gr' },
+      { name: 'Christos Balcherakis',        position: 'Goalkeepers', country: 'gr', image: 'assets/images/balcherakis.jpg' },
       // Defenders
       { name: 'Juan Maresca',      position: 'Defenders', country: 'ar', role: 'Centre-Back' },
       { name: 'Dirk van de Berg',  position: 'Defenders', country: 'nl', role: 'Centre-Back' },
