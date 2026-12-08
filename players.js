@@ -15,6 +15,9 @@ const players = [
       { name: 'Zende Afrifa',  position: 'Defenders', country: 'gh', role: 'Centre-Back' },
       { name: 'Markus Händel',     position: 'Defenders', country: 'at', role: 'Right-Back', image: 'assets/images/handel.jpg' },
       { name: 'Clemence Balogun',  position: 'Defenders', country: 'gb-eng', role: 'Right-Back' },
+      { name: 'Nikoloz Khoinikhadze',  position: 'Defenders', country: 'ge', role: 'Left-Back' },
+      { name: 'Daichi Yamada',  position: 'Defenders', country: 'jp', role: 'Left-Back' },
+      { name: 'Teemu Fatakköndam',  position: 'Defenders', country: 'fi', role: 'Left-Back' },
       // Midfielders 
       { name: 'Lars Svenøy', position: 'Midfielders', country: 'fi', role: 'Central Midfielder' },
       { name: 'Andrés Parra', position: 'Midfielders', country: 'es', role: 'Central Midfielder' },
