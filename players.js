@@ -29,8 +29,11 @@ const players = [
       { name: 'Haruto Yamaguchi', position: 'Midfielders', country: 'jp', role: 'Central Midfielder' },
       // Forwards
       { name: 'Mario Kutter',      position: 'Forwards', country: 'de', role: 'Striker' },
-      { name: 'Laude Cabal', position: 'Forwards', country: 'fr', role: 'Striker' },,
+      { name: 'Laude Cabal', position: 'Forwards', country: 'fr', role: 'Striker' },
       { name: 'DC Veer Mento Joshipacha', position: 'Forwards', country: 'pg', role: 'Striker' },
       { name: 'Yoshinari Kanachoda', position: 'Forwards', country: 'jp', role: 'Striker', image: 'https://i.pinimg.com/736x/26/d9/20/26d9209ea867258b01f4390c4fe3da37.jpg' },
-      { name: 'Boubacar Garmaré', position: 'Forwards', country: 'ci', role: 'Striker' }
+      { name: 'Boubacar Garmaré', position: 'Forwards', country: 'ci', role: 'Striker' },
+      { name: 'Per Gunnersen', position: 'Forwards', country: 'no', role: 'Right-Winger' },
+      { name: 'Paecanha', position: 'Forwards', country: 'br', role: 'Right-Winger' },
+      { name: 'Nathaniel Nygg', position: 'Forwards', country: 'gb-eng', role: 'Right-Winger' }
     ];
