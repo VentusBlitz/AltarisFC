@@ -19,6 +19,13 @@ const players = [
 { name: 'Daichi Yamada', position: 'Defenders', country: 'jp', role: 'Left-Back' },
 { name: 'Teemu Fatakköndam', position: 'Defenders', country: 'fi', role: 'Left-Back' },
 // Midfielders
+{ name: 'Clément Ponga', position: 'Midfielders', country: 'fr', role: 'Defensive Midfielder' },
+{ name: 'Tørvald Lund', position: 'Midfielders', country: 'no', role: 'Defensive Midfielder' },
+{ name: 'Luis Molesto', position: 'Midfielders', country: 'co', role: 'Defensive Midfielder' },
+{ name: 'Tsholofelo Hagukhaabo', position: 'Midfielders', country: 'na', role: 'Defensive Midfielder' },
+{ name: 'Lars Lassen', position: 'Midfielders', country: 'dk', role: 'Defensive Midfielder' },
+{ name: 'Alberto Rocha', position: 'Midfielders', country: 'uy', role: 'Defensive Midfielder' },
+{ name: 'Vladimir Bolod', position: 'Midfielders', country: 'by', role: 'Defensive Midfielder' },
 { name: 'Lars Svenøy', position: 'Midfielders', country: 'fi', role: 'Central Midfielder' },
 { name: 'Andrés Parra', position: 'Midfielders', country: 'es', role: 'Central Midfielder' },
 { name: 'Horninha', position: 'Midfielders', country: 'pt', role: 'Central Midfielder', image: 'https://i.pinimg.com/736x/31/3f/dc/313fdca4ec088357966687c7c27c3dcc.jpg' },
