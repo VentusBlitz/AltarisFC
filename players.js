@@ -37,6 +37,7 @@ const players = [
 { name: 'Stanislav Lobodonka', position: 'Midfielders', country: 'sk', role: 'Central Midfielder' },
 { name: 'Abhishek Laora', position: 'Midfielders', country: 'in', role: 'Central Midfielder' },
 { name: 'Haruto Yamaguchi', position: 'Midfielders', country: 'jp', role: 'Central Midfielder' },
+{ name: 'Rodrigo Barricado', position: 'Midfielders', country: 'br', role: 'Central Midfielder' },
 { name: 'Emenike Kalu', position: 'Midfielders', country: 'ng', role: 'Left Midfielder' },
 { name: 'Igor Khankov', position: 'Midfielders', country: 'ru', role: 'Right Midfielder', image: 'assets/images/khankov.png' },
 { name: 'Arthur Moreira', position: 'Midfielders', country: 'br', role: 'Right Midfielder' },
