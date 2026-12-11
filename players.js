@@ -42,7 +42,7 @@ const players = [
 { name: 'Igor Khankov', position: 'Midfielders', country: 'ru', role: 'Right Midfielder', image: 'assets/images/khankov.png' },
 { name: 'Arthur Moreira', position: 'Midfielders', country: 'br', role: 'Right Midfielder' },
 { name: 'Morten Ichgaard', position: 'Midfielders', country: 'no', role: 'Right Midfielder' },
-{ name: 'Philipp Gegen', position: 'Midfielders', country: 'de', role: 'Attacking Midfielder' },
+{ name: 'Philipp Gegen', position: 'Midfielders', country: 'de', role: 'Attacking Midfielder', image: 'assets/images/gegen.png' },
 { name: 'Gand-Sung Lee', position: 'Midfielders', country: 'kp', role: 'Attacking Midfielder' },
 { name: 'Jonas Kochzucher', position: 'Midfielders', country: 'de', role: 'Attacking Midfielder' },
 { name: 'Petr Panudek', position: 'Midfielders', country: 'cz', role: 'Attacking Midfielder' },
