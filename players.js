@@ -23,7 +23,7 @@ const players = [
 { name: 'Teemu Fatakköndam', position: 'Defenders', country: 'fi', role: 'Left-Back' },
 // Midfielders
 { name: 'Clément Ponga', position: 'Midfielders', country: 'fr', role: 'Defensive Midfielder' },
-{ name: 'Tørvald Lund', position: 'Midfielders', country: 'no', role: 'Defensive Midfielder' },
+{ name: 'Tørvald Lund', position: 'Midfielders', country: 'se', role: 'Defensive Midfielder' },
 { name: 'Luis Molesto', position: 'Midfielders', country: 'co', role: 'Defensive Midfielder' },
 { name: 'Tsholofelo Hagukhaabo', position: 'Midfielders', country: 'na', role: 'Defensive Midfielder' },
 { name: 'Lars Lassen', position: 'Midfielders', country: 'dk', role: 'Defensive Midfielder' },
@@ -37,6 +37,10 @@ const players = [
 { name: 'Stanislav Lobodonka', position: 'Midfielders', country: 'sk', role: 'Central Midfielder' },
 { name: 'Abhishek Laora', position: 'Midfielders', country: 'in', role: 'Central Midfielder' },
 { name: 'Haruto Yamaguchi', position: 'Midfielders', country: 'jp', role: 'Central Midfielder' },
+{ name: 'Emenike Kalu', position: 'Midfielders', country: 'ng', role: 'Left Midfielder' },
+{ name: 'Igor Khankov', position: 'Midfielders', country: 'ru', role: 'Right Midfielder' },
+{ name: 'Arthur Moreira', position: 'Midfielders', country: 'br', role: 'Right Midfielder' },
+{ name: 'Morten Ichgaard', position: 'Midfielders', country: 'no', role: 'Right Midfielder' },
 // Forwards
 { name: 'Mario Kutter', position: 'Forwards', country: 'de', role: 'Striker' },
 { name: 'Laude Cabal', position: 'Forwards', country: 'fr', role: 'Striker' },
