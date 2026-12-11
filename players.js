@@ -38,7 +38,7 @@ const players = [
 { name: 'Abhishek Laora', position: 'Midfielders', country: 'in', role: 'Central Midfielder' },
 { name: 'Haruto Yamaguchi', position: 'Midfielders', country: 'jp', role: 'Central Midfielder' },
 { name: 'Emenike Kalu', position: 'Midfielders', country: 'ng', role: 'Left Midfielder' },
-{ name: 'Igor Khankov', position: 'Midfielders', country: 'ru', role: 'Right Midfielder' },
+{ name: 'Igor Khankov', position: 'Midfielders', country: 'ru', role: 'Right Midfielder', image: 'assets/images/khankov.png' },
 { name: 'Arthur Moreira', position: 'Midfielders', country: 'br', role: 'Right Midfielder' },
 { name: 'Morten Ichgaard', position: 'Midfielders', country: 'no', role: 'Right Midfielder' },
 // Forwards
