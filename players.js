@@ -25,6 +25,7 @@ const players = [
 { name: 'Nikoloz Khoinikhadze', position: 'Defenders', country: 'ge', role: 'Left-Back' },
 { name: 'Daichi Yamada', position: 'Defenders', country: 'jp', role: 'Left-Back' },
 { name: 'Teemu Fatakköndam', position: 'Defenders', country: 'fi', role: 'Left-Back' },
+{ name: 'Yacine Al-Chulkouni', position: 'Defenders', country: 'dz', role: 'Left-Back' },
 // Midfielders
 { name: 'Clément Ponga', position: 'Midfielders', country: 'fr', role: 'Defensive Midfielder' },
 { name: 'Tørvald Lund', position: 'Midfielders', country: 'se', role: 'Defensive Midfielder' },
@@ -33,6 +34,8 @@ const players = [
 { name: 'Lars Lassen', position: 'Midfielders', country: 'dk', role: 'Defensive Midfielder' },
 { name: 'Alberto Rocha', position: 'Midfielders', country: 'uy', role: 'Defensive Midfielder' },
 { name: 'Vladimir Bolod', position: 'Midfielders', country: 'by', role: 'Defensive Midfielder' },
+{ name: 'Lucien Khechané', position: 'Midfielders', country: 'gn', role: 'Defensive Midfielder' },
+{ name: 'Morgan Podultano', position: 'Midfielders', country: 'fr', role: 'Defensive Midfielder' },
 { name: 'Lars Svenøy', position: 'Midfielders', country: 'fi', role: 'Central Midfielder' },
 { name: 'Andrés Parra', position: 'Midfielders', country: 'es', role: 'Central Midfielder' },
 { name: 'Horninha', position: 'Midfielders', country: 'pt', role: 'Central Midfielder', image: 'https://i.pinimg.com/736x/31/3f/dc/313fdca4ec088357966687c7c27c3dcc.jpg' },
