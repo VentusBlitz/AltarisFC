@@ -10,6 +10,7 @@ const players = [
 { name: 'Dirk van de Berg', position: 'Defenders', country: 'nl', role: 'Centre-Back' },
 { name: 'Jose Gomes', position: 'Defenders', country: 'pt', role: 'Centre-Back' },
 { name: 'Zsolt Biri', position: 'Defenders', country: 'hu', role: 'Centre-Back' },
+{ name: 'Jean Mereaux', position: 'Defenders', country: 'fr', role: 'Centre-Back' },
 { name: 'Magnus Windenhelm', position: 'Defenders', country: 'dk', role: 'Centre-Back' },
 { name: 'Adolph Heielreich', position: 'Defenders', country: 'de', role: 'Centre-Back' },
 { name: 'Santiago Pachachocha', position: 'Defenders', country: 'cl', role: 'Centre-Back' },
