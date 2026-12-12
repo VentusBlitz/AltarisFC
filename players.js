@@ -1,5 +1,6 @@
 const players = [
 // Goalkeepers
+{ name: 'Celso Ávila', position: 'Goalkeepers', country: 'br' },
 { name: 'Cesar Pidofíilio', position: 'Goalkeepers', country: 'es', image: 'assets/images/pidofilio.jpg' },
 { name: 'Ionuț Panu', position: 'Goalkeepers', country: 'ro' },
 { name: 'Theodore Pantköhler', position: 'Goalkeepers', country: 'de' },
