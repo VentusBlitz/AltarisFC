@@ -25,7 +25,7 @@ const players = [
 { name: 'Nikoloz Khoinikhadze', position: 'Defenders', country: 'ge', role: 'Left-Back' },
 { name: 'Daichi Yamada', position: 'Defenders', country: 'jp', role: 'Left-Back' },
 { name: 'Teemu Fatakköndam', position: 'Defenders', country: 'fi', role: 'Left-Back' },
-{ name: 'Yacine Al-Chulkouni', position: 'Defenders', country: 'dz', role: 'Left-Back' },
+{ name: 'Yacine Al-Chulkouni', position: 'Defenders', country: 'dz', role: 'Left-Back', image: 'assets/images/al-chulkouni.jpg' },
 // Midfielders
 { name: 'Clément Ponga', position: 'Midfielders', country: 'fr', role: 'Defensive Midfielder' },
 { name: 'Tørvald Lund', position: 'Midfielders', country: 'se', role: 'Defensive Midfielder' },
