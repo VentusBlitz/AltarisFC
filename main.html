@@ -212,19 +212,7 @@
         { name: "Nathaniel Nygg", goals: 7, assists: 22 },
         { name: "Santiago Pachachocha", goals: 0, assists: 1 }
       ],
-      FC27: [
-        { name: "Victor Bokachodés", goals: 12, assists: 22 },
-        { name: "Gustav Nygård", goals: 12, assists: 9 },
-        { name: "Mauricio Guchattini", goals: 11, assists: 9 },
-        { name: "Bruno Gudmarães", goals: 3, assists: 10 },
-        { name: "Michael Schweinfuchs", goals: 1, assists: 5 },
-        { name: "Abhishek Laora", goals: 0, assists: 6 },
-        { name: "Nick O'Teán", goals: 5, assists: 0 },
-        { name: "Lucien Khechané", goals: 1, assists: 3 },
-        { name: "Morgan Podultano", goals: 0, assists: 3 },
-        { name: "Yaya Hegeché", goals: 1, assists: 0 },
-        { name: "Rampersad Naroogopal", goals: 0, assists: 1 }
-      ]
+      FC27: []
     };
 
     const statsBody = document.getElementById('statsBody');
@@ -245,6 +233,60 @@
       document.querySelectorAll('#statsTable th').forEach(th =>
         th.classList.toggle('sorted', th.dataset.key === sortKey));
     }
+
+    // ---- Load stats from Google Sheets (auto-sorted by goal contributions) ----
+    const SHEET_ID = '1I9zaEKO4dvg1Ma3dUAv66M3KVUGRXBKr5kzUNrEP1dI';
+    const SHEETS = {
+      FC27: { id: SHEET_ID, tab: 'Sheet1' }
+      // FC26: { id: 'ANOTHER_SHEET_ID', tab: 'Sheet1' }   // optional
+    };
+
+    function parseCSV(text) {
+      const rows = []; let row = [], cell = '', quoted = false;
+      for (let i = 0; i < text.length; i++) {
+        const c = text[i];
+        if (quoted) {
+          if (c === '"' && text[i + 1] === '"') { cell += '"'; i++; }
+          else if (c === '"') quoted = false;
+          else cell += c;
+        } else if (c === '"') quoted = true;
+        else if (c === ',') { row.push(cell); cell = ''; }
+        else if (c === '\n' || c === '\r') {
+          if (c === '\r' && text[i + 1] === '\n') i++;
+          row.push(cell); rows.push(row); row = []; cell = '';
+        } else cell += c;
+      }
+      if (cell || row.length) { row.push(cell); rows.push(row); }
+      return rows;
+    }
+
+    async function loadSheet(game) {
+      const s = SHEETS[game];
+      const url = `https://docs.google.com/spreadsheets/d/${s.id}/gviz/tq?tqx=out:csv&sheet=${encodeURIComponent(s.tab)}`;
+      try {
+        const res = await fetch(url, { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const [header, ...rows] = parseCSV(await res.text());
+        const col = n => header.findIndex(h => h.trim().toLowerCase() === n);
+        const iName = col('name'), iGoals = col('goals'), iAssists = col('assists');
+        if (iName < 0 || iGoals < 0 || iAssists < 0) throw new Error('Missing Name/Goals/Assists columns');
+
+        statsData[game] = rows
+          .filter(r => r[iName] && r[iName].trim())
+          .map(r => ({
+            name: r[iName].trim(),
+            goals: Number(r[iGoals]) || 0,
+            assists: Number(r[iAssists]) || 0
+          }));
+
+        // always show the top contributor first when fresh data arrives
+        sortKey = 'contrib'; sortDir = -1;
+        if (currentGame === game) renderStats();
+      } catch (err) {
+        console.warn('Could not load ' + game + ' stats from Google Sheets:', err);
+      }
+    }
+    Object.keys(SHEETS).forEach(loadSheet);
 
     document.querySelectorAll('#statsTable th').forEach(th => th.addEventListener('click', () => {
       const k = th.dataset.key;
