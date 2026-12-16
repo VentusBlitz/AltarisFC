@@ -164,15 +164,15 @@
       const matches = p => !q || [p.name, p.role, p.position, (COUNTRY_BY_CODE[p.country] || {}).name]
         .filter(Boolean).join(' ').toLowerCase().includes(q);
 
-      let shown = 0, index = 0;
+      let shown = 0;
       squadList.innerHTML = POSITIONS.map(pos => {
-        index++;
+        const total = players.filter(p => p.position === pos).length;   // all players in this group
         const list = players.filter(p => p.position === pos && matches(p));
         shown += list.length;
         if (!list.length) return '';
         return `
       <section id="${pos.toLowerCase()}">
-        <h2><span class="section-index">${String(index).padStart(2, '0')}</span> ${pos} <span class="section-line"></span></h2>
+        <h2><span class="section-index">${String(total).padStart(2, '0')}</span> ${pos} <span class="section-line"></span></h2>
         <div class="card-container">${list.map(playerCard).join('')}
         </div>
       </section>`;
