@@ -19,6 +19,7 @@ const players = [
 { name: 'Markus Händel', position: 'Defenders', country: 'at', role: 'Right-Back', image: 'assets/images/handel.jpg' },
 { name: 'Clemence Balogun', position: 'Defenders', country: 'gb-eng', role: 'Right-Back' },
 { name: 'Richard Hornbuckle', position: 'Defenders', country: 'gb-eng', role: 'Right-Back' },
+{ name: 'Jean Chudibo', position: 'Defenders', country: 'fr', role: 'Centre-Back' },
 { name: 'Ivan Khankić', position: 'Defenders', country: 'hr', role: 'Right-Back' },
 { name: 'Rampersad Naroogopal', position: 'Defenders', country: 'tt', role: 'Right-Back' },
 { name: 'Avik Haradhan', position: 'Defenders', country: 'in', role: 'Right-Back' },
