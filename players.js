@@ -55,6 +55,7 @@ const players = [
 { name: 'Gand-Sung Lee', position: 'Midfielders', country: 'kp', role: 'Attacking Midfielder' },
 { name: 'Jonas Kochzucher', position: 'Midfielders', country: 'de', role: 'Attacking Midfielder' },
 { name: 'Petr Panudek', position: 'Midfielders', country: 'cz', role: 'Attacking Midfielder' },
+{ name: 'Alexei Fakov', position: 'Midfielders', country: 'ru', role: 'Attacking Midfielder' },
 { name: 'Bruno Gudmarães', position: 'Midfielders', country: 'br', role: 'Attacking Midfielder' },
 // Forwards
 { name: 'Mario Kutter', position: 'Forwards', country: 'de', role: 'Striker' },
